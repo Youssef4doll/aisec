@@ -1,0 +1,12 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="All services" type="CompoundRunConfigurationType">
+    <toRun name="1 Eureka 8761" type="ShConfigurationType" />
+    <toRun name="2 Candidat 8081" type="ShConfigurationType" />
+    <toRun name="3 Job 8082" type="ShConfigurationType" />
+    <toRun name="4 Meeting 8083" type="ShConfigurationType" />
+    <toRun name="5 Meeting 8093" type="ShConfigurationType" />
+    <toRun name="6 Notification 8084" type="ShConfigurationType" />
+    <toRun name="7 Notification 8094" type="ShConfigurationType" />
+    <method v="2" />
+  </configuration>
+</component>
