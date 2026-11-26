@@ -73,3 +73,4 @@ curl http://localhost:8084/api/notifications/hello
 ## Capture du dashboard Eureka
 
 ![Dashboard Eureka](docs/eureka-dashboard.jpg)
+# eya
