@@ -1,0 +1,12 @@
+# Question 2.b - logs de la Gateway (stratégie par défaut), 10 appels GET http://localhost:8085/candidat/hello
+# Deux instances de Candidat : 8081 et 8091
+2026-11-27T09:56:54.760+01:00 TRACE s.c.g.f.ReactiveLoadBalancerClientFilter : LoadBalancerClientFilter url chosen: http://172.20.10.3:8091/candidat/hello
+2026-11-27T09:56:54.779+01:00 TRACE s.c.g.f.ReactiveLoadBalancerClientFilter : LoadBalancerClientFilter url chosen: http://172.20.10.3:8081/candidat/hello
+2026-11-27T09:56:54.792+01:00 TRACE s.c.g.f.ReactiveLoadBalancerClientFilter : LoadBalancerClientFilter url chosen: http://172.20.10.3:8091/candidat/hello
+2026-11-27T09:56:54.803+01:00 TRACE s.c.g.f.ReactiveLoadBalancerClientFilter : LoadBalancerClientFilter url chosen: http://172.20.10.3:8081/candidat/hello
+2026-11-27T09:56:54.813+01:00 TRACE s.c.g.f.ReactiveLoadBalancerClientFilter : LoadBalancerClientFilter url chosen: http://172.20.10.3:8091/candidat/hello
+2026-11-27T09:56:54.824+01:00 TRACE s.c.g.f.ReactiveLoadBalancerClientFilter : LoadBalancerClientFilter url chosen: http://172.20.10.3:8081/candidat/hello
+2026-11-27T09:57:00.623+01:00 TRACE s.c.g.f.ReactiveLoadBalancerClientFilter : LoadBalancerClientFilter url chosen: http://172.20.10.3:8091/candidat/hello
+2026-11-27T09:57:00.633+01:00 TRACE s.c.g.f.ReactiveLoadBalancerClientFilter : LoadBalancerClientFilter url chosen: http://172.20.10.3:8081/candidat/hello
+2026-11-27T09:57:00.642+01:00 TRACE s.c.g.f.ReactiveLoadBalancerClientFilter : LoadBalancerClientFilter url chosen: http://172.20.10.3:8091/candidat/hello
+2026-11-27T09:57:00.650+01:00 TRACE s.c.g.f.ReactiveLoadBalancerClientFilter : LoadBalancerClientFilter url chosen: http://172.20.10.3:8081/candidat/hello

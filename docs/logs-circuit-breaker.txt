@@ -1,0 +1,13 @@
+# Bonus - Circuit Breaker sur la route Candidat (resilience4j, fallbackUri=forward:/fallback/candidat)
+# Les deux instances de Candidat (8081, 8091) sont arrêtées, puis 8 appels GET http://localhost:8085/candidat/1
+# Configuration : minimum-number-of-calls=3, sliding-window-size=5
+# « instance contactée » = la Gateway a écrit une ligne « url chosen » pour cet appel (elle a essayé Candidat)
+appel 1: {"degraded":true,"message":"Service Candidat temporairement indisponible"} [200]  instance contactée: oui (CLOSED, échec)
+appel 2: {"degraded":true,"message":"Service Candidat temporairement indisponible"} [200]  instance contactée: oui (CLOSED, échec)
+appel 3: {"degraded":true,"message":"Service Candidat temporairement indisponible"} [200]  instance contactée: oui (échec -> passage à OPEN)
+appel 4: {"degraded":true,"message":"Service Candidat temporairement indisponible"} [200]  instance contactée: non (OPEN)
+appel 5: {"degraded":true,"message":"Service Candidat temporairement indisponible"} [200]  instance contactée: non (OPEN)
+appel 6: {"degraded":true,"message":"Service Candidat temporairement indisponible"} [200]  instance contactée: non (OPEN)
+appel 7: {"degraded":true,"message":"Service Candidat temporairement indisponible"} [200]  instance contactée: non (OPEN)
+appel 8: {"degraded":true,"message":"Service Candidat temporairement indisponible"} [200]  instance contactée: non (OPEN)
+# Après 3 échecs le circuit passe à OPEN : la Gateway ne sollicite plus Candidat et renvoie directement la réponse de repli.

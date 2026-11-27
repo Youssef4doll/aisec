@@ -1,0 +1,15 @@
+# Question 3 - logs de la Gateway avec le profil "random" (RandomLoadBalancer pour Candidat uniquement)
+# 12 appels GET http://localhost:8085/candidat/hello, deux instances : 8081 et 8091
+2026-11-27T09:57:07.306+01:00 INFO com.example.gateway.GatewayApplication   : The following 1 profile is active: "random"
+2026-11-27T09:57:14.084+01:00 TRACE s.c.g.f.ReactiveLoadBalancerClientFilter : LoadBalancerClientFilter url chosen: http://172.20.10.3:8091/candidat/hello
+2026-11-27T09:57:14.102+01:00 TRACE s.c.g.f.ReactiveLoadBalancerClientFilter : LoadBalancerClientFilter url chosen: http://172.20.10.3:8091/candidat/hello
+2026-11-27T09:57:14.115+01:00 TRACE s.c.g.f.ReactiveLoadBalancerClientFilter : LoadBalancerClientFilter url chosen: http://172.20.10.3:8081/candidat/hello
+2026-11-27T09:57:14.127+01:00 TRACE s.c.g.f.ReactiveLoadBalancerClientFilter : LoadBalancerClientFilter url chosen: http://172.20.10.3:8091/candidat/hello
+2026-11-27T09:57:14.139+01:00 TRACE s.c.g.f.ReactiveLoadBalancerClientFilter : LoadBalancerClientFilter url chosen: http://172.20.10.3:8091/candidat/hello
+2026-11-27T09:57:14.149+01:00 TRACE s.c.g.f.ReactiveLoadBalancerClientFilter : LoadBalancerClientFilter url chosen: http://172.20.10.3:8091/candidat/hello
+2026-11-27T09:57:14.159+01:00 TRACE s.c.g.f.ReactiveLoadBalancerClientFilter : LoadBalancerClientFilter url chosen: http://172.20.10.3:8091/candidat/hello
+2026-11-27T09:57:14.168+01:00 TRACE s.c.g.f.ReactiveLoadBalancerClientFilter : LoadBalancerClientFilter url chosen: http://172.20.10.3:8091/candidat/hello
+2026-11-27T09:57:14.177+01:00 TRACE s.c.g.f.ReactiveLoadBalancerClientFilter : LoadBalancerClientFilter url chosen: http://172.20.10.3:8081/candidat/hello
+2026-11-27T09:57:14.186+01:00 TRACE s.c.g.f.ReactiveLoadBalancerClientFilter : LoadBalancerClientFilter url chosen: http://172.20.10.3:8091/candidat/hello
+2026-11-27T09:57:14.195+01:00 TRACE s.c.g.f.ReactiveLoadBalancerClientFilter : LoadBalancerClientFilter url chosen: http://172.20.10.3:8081/candidat/hello
+2026-11-27T09:57:14.203+01:00 TRACE s.c.g.f.ReactiveLoadBalancerClientFilter : LoadBalancerClientFilter url chosen: http://172.20.10.3:8081/candidat/hello

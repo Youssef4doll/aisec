@@ -1,0 +1,86 @@
+{
+  "info": {
+    "name": "Atelier API Gateway",
+    "description": "Atelier n°6 - requêtes passant par la Gateway (http://localhost:8085). Chaque requête vérifie le code 200.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "gateway", "value": "http://localhost:8085" }
+  ],
+  "event": [
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          "pm.test(\"Statut 200\", function () {",
+          "    pm.response.to.have.status(200);",
+          "});"
+        ]
+      }
+    }
+  ],
+  "item": [
+    {
+      "name": "Candidat",
+      "item": [
+        {
+          "name": "GET candidat par ID",
+          "request": { "method": "GET", "url": "{{gateway}}/candidat/1" }
+        },
+        {
+          "name": "GET liste des candidats",
+          "request": { "method": "GET", "url": "{{gateway}}/candidat" }
+        },
+        {
+          "name": "GET instance qui répond (load balancing)",
+          "request": { "method": "GET", "url": "{{gateway}}/candidat/hello" }
+        }
+      ]
+    },
+    {
+      "name": "Job",
+      "item": [
+        {
+          "name": "GET job par ID",
+          "request": { "method": "GET", "url": "{{gateway}}/jobs/1" }
+        },
+        {
+          "name": "GET liste des jobs",
+          "request": { "method": "GET", "url": "{{gateway}}/jobs" }
+        }
+      ]
+    },
+    {
+      "name": "Meeting",
+      "item": [
+        {
+          "name": "GET hello",
+          "request": { "method": "GET", "url": "{{gateway}}/api/meetings/hello" }
+        }
+      ]
+    },
+    {
+      "name": "Notification",
+      "item": [
+        {
+          "name": "GET hello",
+          "request": { "method": "GET", "url": "{{gateway}}/api/notifications/hello" }
+        }
+      ]
+    },
+    {
+      "name": "Documentation OpenAPI",
+      "item": [
+        {
+          "name": "GET api-docs Candidat",
+          "request": { "method": "GET", "url": "{{gateway}}/candidat/v3/api-docs" }
+        },
+        {
+          "name": "GET api-docs Job",
+          "request": { "method": "GET", "url": "{{gateway}}/jobs/v3/api-docs" }
+        }
+      ]
+    }
+  ]
+}
